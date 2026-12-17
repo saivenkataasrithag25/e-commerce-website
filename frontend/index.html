@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover premium everyday essentials at NORTHSTAR.">
+
+    <title>NORTHSTAR | Everyday, Elevated</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS ABOVE ₹2,999
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="#" class="logo">NORTH<span>STAR.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#products">Shop</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <button class="icon-btn" id="searchToggle" aria-label="Search">
+                <i class="symbol">⌕</i>
+            </button>
+
+            <button class="icon-btn" id="accountBtn" aria-label="Account">
+                ♙
+            </button>
+            <a class="nav-admin-link" id="adminDashboardBtn" href="admin.html" hidden>Admin</a>
+            <button class="nav-logout-btn" id="logoutBtn" hidden>Logout</button>
+
+            <button class="cart-btn" id="cartToggle" aria-label="Shopping cart">
+                Bag <span id="cartCount">0</span>
+            </button>
+
+            <button class="menu-btn" id="menuToggle" aria-label="Toggle menu">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- Search -->
+    <div class="search-panel" id="searchPanel">
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Search for products..."
+        >
+        <button id="searchButton">Search</button>
+    </div>
+
+    <!-- Hero -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">THE EVERYDAY COLLECTION</span>
+
+                <h1>
+                    Discover the art of
+                    <em>living better.</em>
+                </h1>
+
+                <p>
+                    Thoughtfully selected essentials.
+                    Beautifully designed for the way you live.
+                </p>
+
+                <a href="#products" class="primary-btn">
+                    Explore Collection →
+                </a>
+
+                <div class="hero-note">
+                    QUALITY · DESIGN · EVERYDAY LIVING
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200"
+                    alt="Modern lifestyle shopping collection"
+                >
+
+                <div class="image-caption">
+                    <span>01 / OUR COLLECTION</span>
+                    <span>Made for everyday.</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Categories -->
+        <section class="categories section" id="categories">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE BY STYLE</span>
+                    <h2>Find your favorites.</h2>
+                </div>
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category-card" data-category="Electronics">
+                    <img
+                        src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=700"
+                        alt="Electronics"
+                    >
+                    <span>Electronics</span>
+                </button>
+
+                <button class="category-card" data-category="Fashion">
+                    <img
+                        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700"
+                        alt="Fashion"
+                    >
+                    <span>Fashion</span>
+                </button>
+
+                <button class="category-card" data-category="Home & Living">
+                    <img
+                        src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700"
+                        alt="Home and Living"
+                    >
+                    <span>Home & Living</span>
+                </button>
+
+                <button class="category-card" data-category="Accessories">
+                    <img
+                        src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700"
+                        alt="Accessories"
+                    >
+                    <span>Accessories</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Products -->
+        <section class="products section" id="products">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">CURATED FOR YOU</span>
+                    <h2>Our collection.</h2>
+                    <p>Discover pieces worth keeping.</p>
+                </div>
+
+                <select id="sortSelect" aria-label="Sort products">
+                    <option value="featured">Featured</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                    <option value="newest">Newest</option>
+                </select>
+            </div>
+
+            <div class="filter-bar">
+
+                <button class="filter-btn active" data-category="All">
+                    All
+                </button>
+
+                <button class="filter-btn" data-category="Electronics">
+                    Electronics
+                </button>
+
+                <button class="filter-btn" data-category="Fashion">
+                    Fashion
+                </button>
+
+                <button class="filter-btn" data-category="Home & Living">
+                    Home & Living
+                </button>
+
+                <button class="filter-btn" data-category="Accessories">
+                    Accessories
+                </button>
+
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+                <p class="loading">Loading products...</p>
+
+            </div>
+
+        </section>
+
+        <!-- Promotional Banner -->
+        <section class="promo-section" id="about">
+
+            <div>
+                <span class="eyebrow">THE NORTHSTAR PROMISE</span>
+
+                <h2>
+                    Less ordinary.
+                    <em>More meaningful.</em>
+                </h2>
+
+                <p>
+                    We believe great products should make everyday
+                    moments feel extraordinary.
+                </p>
+
+                <a href="#products" class="light-btn">
+                    Shop the collection →
+                </a>
+            </div>
+
+            <div class="promo-image">
+                <img
+                    src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1000"
+                    alt="Northstar shopping experience"
+                >
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <div>
+                <a href="#" class="logo">NORTH<span>STAR.</span></a>
+                <p>Everyday essentials. Elevated experiences.</p>
+            </div>
+
+            <div>
+                <h4>Explore</h4>
+                <a href="#home">Home</a>
+                <a href="#products">Shop</a>
+                <a href="#categories">Categories</a>
+            </div>
+
+            <div>
+                <h4>Customer Care</h4>
+                <a href="#about">About Us</a>
+                <a href="mailto:support@northstar.example">Contact</a>
+                <button id="ordersBtn" class="footer-link">
+                    My Orders
+                </button>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 NORTHSTAR. All rights reserved.
+        </div>
+
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer">
+
+        <div class="drawer-heading">
+            <h2>Your Bag</h2>
+            <button id="closeCart" aria-label="Close cart">✕</button>
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <div class="cart-summary">
+
+            <div>
+                <span>Subtotal</span>
+                <strong id="cartSubtotal">₹0</strong>
+            </div>
+
+            <p>Shipping calculated at checkout.</p>
+
+            <button class="primary-btn full-btn" id="checkoutBtn">
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- Account Modal -->
+    <div class="modal" id="accountModal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="closeAccount" aria-label="Close">✕</button>
+
+            <h2 id="accountTitle">Welcome Back</h2>
+
+            <p id="accountDescription">
+                Login to continue shopping.
+            </p>
+
+            <form id="accountForm">
+
+                <input
+                    type="text"
+                    id="accountName"
+                    placeholder="Your Name"
+                    autocomplete="name"
+                    hidden
+                >
+
+                <input
+                    type="email"
+                    id="accountEmail"
+                    placeholder="Email Address"
+                    autocomplete="email"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="accountPassword"
+                    placeholder="Password (minimum 8 characters)"
+                    autocomplete="current-password"
+                    minlength="8"
+                    required
+                >
+
+                <button class="primary-btn full-btn" type="submit">
+                    Continue
+                </button>
+
+            </form>
+
+            <p class="switch-account">
+                <span id="switchText">Don't have an account?</span>
+                <button id="switchAccount">Register</button>
+            </p>
+
+            <p id="accountMessage" class="message"></p>
+
+        </div>
+
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkoutModal">
+
+        <div class="modal-content checkout-content">
+
+            <button class="modal-close" id="closeCheckout" aria-label="Close">✕</button>
+
+            <h2>Complete your order.</h2>
+
+            <p>Enter your delivery details below.</p>
+
+            <form id="checkoutForm">
+
+                <input
+                    type="text"
+                    id="shippingName"
+                    placeholder="Full Name"
+                    autocomplete="name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="shippingPhone"
+                    placeholder="Phone Number"
+                    autocomplete="tel"
+                    pattern="[0-9]{10}"
+                    title="Enter a 10-digit phone number"
+                    required
+                >
+
+                <textarea
+                    id="shippingAddress"
+                    placeholder="Full Delivery Address"
+                    required
+                ></textarea>
+
+                <input
+                    type="text"
+                    id="shippingCity"
+                    placeholder="City"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="shippingPostal"
+                    placeholder="Postal Code"
+                    pattern="[0-9]{6}"
+                    title="Enter a 6-digit postal code"
+                    required
+                >
+
+                <label class="payment-label" for="paymentMethod">Payment Method</label>
+                <select id="paymentMethod" class="payment-select" required>
+                    <option value="Cash on Delivery">Cash on Delivery</option>
+                    <option value="Razorpay">Pay Online (Razorpay - Test Mode)</option>
+                </select>
+                <p class="payment-info">Razorpay is configured for test payments. No real money is collected in test mode.</p>
+
+                <button type="submit" class="primary-btn full-btn">
+                    Place Order
+                </button>
+
+            </form>
+
+            <p id="checkoutMessage" class="message"></p>
+
+        </div>
+
+    </div>
+
+    <!-- Order History Modal -->
+    <div class="modal" id="ordersModal">
+
+        <div class="modal-content orders-content">
+
+            <button class="modal-close" id="closeOrders" aria-label="Close">✕</button>
+
+            <h2>My Orders</h2>
+
+            <div id="ordersList"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Product Details Modal -->
+    <div class="modal" id="productModal">
+
+        <div class="modal-content product-details">
+
+            <button class="modal-close" id="closeProduct" aria-label="Close">✕</button>
+
+            <div id="productDetailsContent"></div>
+
+        </div>
+
+    </div>
+
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
